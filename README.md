@@ -4,6 +4,8 @@ Welcome to the Advent of Code[^aoc] Kotlin project created using the [Advent of 
 
 Here you can find my solutions (and also failed attempts) for [Advent of Code 2026](https://adventofcode.com/2026/) using Kotlin. I try to be as much idiomatic as possible and write clean code over hacky/smarty solution.
 
+All the solutions are written by me. [Claude Code](https://claude.com/claude-code) only takes care of the project structure (build setup, shared utilities and the day template).
+
 * [Day 1](./src/main/kotlin/day01/main.kt)
 
 My solutions for other years:
