@@ -7,6 +7,7 @@ Here you can find my solutions (and also failed attempts) for [Advent of Code 20
 All the solutions are written by me. [Claude Code](https://claude.com/claude-code) only takes care of the project structure (build setup, shared utilities and the day template).
 
 * [Day 1](./src/main/kotlin/day01/main.kt)
+* [Day 2](./src/main/kotlin/day02/main.kt)
 
 My solutions for other years:
 * [2024](https://github.com/JavierMF/AdventOfCode2024)
