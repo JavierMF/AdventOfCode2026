@@ -8,6 +8,7 @@ All the solutions are written by me. [Claude Code](https://claude.com/claude-cod
 
 * [Day 1](./src/main/kotlin/day01/main.kt)
 * [Day 2](./src/main/kotlin/day02/main.kt)
+* [Day 3](./src/main/kotlin/day03/main.kt)
 
 My solutions for other years:
 * [2024](https://github.com/JavierMF/AdventOfCode2024)

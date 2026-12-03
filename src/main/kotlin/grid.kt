@@ -96,4 +96,6 @@ data class Grid(
     fun allCoords(): Set<Coords> = (0 .. maxX)
         .flatMap { x -> (0 .. maxY).map { y -> Coords(x, y) } }
         .toSet()
+
+    fun cellsInRow(row: Int) = cells.filter { it.coords.y == row }
 }
